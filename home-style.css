@@ -1,0 +1,253 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#f8f9fa;
+}
+
+
+
+/* Navigation */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:#14213d;
+    color:white;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:bold;
+    color:#fca311;
+
+}
+
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+
+}
+
+
+nav a:hover{
+
+    color:#fca311;
+
+}
+
+
+
+/* Hero Section */
+
+.hero{
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    padding:70px;
+
+    background:linear-gradient(
+        135deg,
+        #14213d,
+        #1d3557
+    );
+
+    color:white;
+
+}
+
+
+.hero-text{
+
+    width:50%;
+
+}
+
+
+.hero-text h1{
+
+    font-size:45px;
+    margin-bottom:20px;
+
+}
+
+
+.hero-text p{
+
+    font-size:18px;
+    margin-bottom:30px;
+
+}
+
+
+button{
+
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+
+    background:#fca311;
+    color:white;
+
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#e85d04;
+
+}
+
+
+.second-btn{
+
+    background:white;
+    color:#14213d;
+    margin-left:15px;
+
+}
+
+
+.hero-image{
+
+    font-size:150px;
+
+}
+
+
+
+/* Categories */
+
+
+.categories{
+
+    text-align:center;
+    padding:50px;
+
+}
+
+
+.categories h2,
+.products h2{
+
+    color:#14213d;
+    margin-bottom:30px;
+
+}
+
+
+.category-box{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+}
+
+
+.category-box div{
+
+    background:white;
+
+    width:250px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px gray;
+
+}
+
+
+
+/* Products */
+
+
+.products{
+
+    text-align:center;
+    padding:50px;
+
+}
+
+
+.product-container{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+}
+
+
+.card{
+
+    background:white;
+
+    width:250px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px #ccc;
+
+}
+
+
+.card h3{
+
+    color:#14213d;
+    margin-bottom:15px;
+
+}
+
+
+.card p{
+
+    color:#e85d04;
+    font-size:20px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Footer */
+
+
+footer{
+
+    background:#14213d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
